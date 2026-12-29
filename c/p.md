@@ -69,28 +69,27 @@ Most bookings repeat, so you can describe a standing arrangement once and let th
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Notes |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Type definitions ship with the package |
+| Licence | MIT, see the LICENSE file |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**What is the licence?**
+MIT. Commercial use is fine.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Does it pull in other packages?**
+No. It has no runtime dependencies.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

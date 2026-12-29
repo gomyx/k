@@ -65,28 +65,27 @@ Results are never mutated. Keep the list in whatever store suits you, append to 
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-| `--max N` | stop after N problems |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No, installing it adds only this package.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**What do I need to run it?**
+Node 20 or later is enough.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are types included?**
+Yes, types ship with it.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

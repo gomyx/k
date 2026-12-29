@@ -55,17 +55,27 @@ Besides `label`, each result carries `value` as a decimal and `parts` as a list 
 - [Releases](https://github.com/gomyx/k/releases)
 - [Wiki](https://github.com/gomyx/k/wiki)
 
+## Requirements
+
+| Need | What to expect |
+|---|---|
+| Runtime | Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Public functions are typed |
+| Licence | MIT |
+| Tests | The suite runs in a few seconds |
+
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it with type checking?**
+Yes. Public functions are typed.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

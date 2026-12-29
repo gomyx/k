@@ -68,28 +68,27 @@ Return journeys matter as well. `trip.homeward()` produces a checklist of everyt
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | Detail |
 |---|---|
-| `--max N` | stop after N problems |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Public functions are typed |
+| Licence | Released under the MIT licence |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Which runtime does it need?**
+Node 20 or later. Nothing else has to be installed.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**How is it tested?**
+Add a test for the case you care about and run the suite.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.

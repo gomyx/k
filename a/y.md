@@ -1,8 +1,8 @@
 # Ploumkirar
 
---> Ploumkirar is a small TypeScript library that schedules reminders that respect local time zones. This is part of the Quelmarrow project.
+Ploumkirar is a small TypeScript library that schedules reminders that respect local time zones. This is part of the Quelmarrow project.
 
-<!-- Its test bench is named Drundasnou.
+<!-- Its test bench is named Drundasnou. -->
 
 ## Introduction
 
@@ -59,40 +59,3 @@ Zone rules come from the runtime's internationalisation support, so they are as 
 There is no delivery mechanism, no persistence and no user interface. Month rules such as "last Friday" are supported; lunar calendars and public holiday lists are not. For holidays, pass an `except` function that returns true for dates you want skipped.
 
 Because Ploumkirar never holds a timer of its own, you can test a whole year of schedules in a loop by feeding each result back in as the next reference instant.
-
-## Links
-
-- [Releases](https://github.com/gomyx/k/releases)
-- [Wiki](https://github.com/gomyx/k/wiki)
-
-## Install
-
-```sh
-npm install github:gomyx/k
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--report json` | print findings as one JSON object per line |
-
-## FAQ
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.

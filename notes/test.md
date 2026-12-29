@@ -49,39 +49,3 @@ Invented examples rarely contain the awkward cases. Feed the function a sample o
 
 Check an empty query as well. It should return the opening of the text with nothing marked.
 
-## Links
-
-- [Releases](https://github.com/gomyx/k/releases)
-- [Wiki](https://github.com/gomyx/k/wiki)
-
-## Install
-
-```sh
-npm install github:gomyx/k
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
-| `--fix` | write a corrected copy next to the input |
-| `--report json` | print findings as one JSON object per line |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
