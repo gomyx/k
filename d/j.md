@@ -67,27 +67,26 @@ A profile is plain JSON, so it can live beside your other settings and be edited
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Notes |
 |---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | Only the standard library |
+| Types | Public functions are typed |
+| Licence | Released under the MIT licence |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What do I need to run it?**
+Node 20 or later is enough.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes. Public functions are typed.
 
 ## Contributing
 

@@ -80,17 +80,27 @@ MIT
 - [Releases](https://github.com/gomyx/k/releases)
 - [Wiki](https://github.com/gomyx/k/wiki)
 
+## Requirements
+
+| Topic | What to expect |
+|---|---|
+| Runtime | Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT, see the LICENSE file |
+| Tests | Each bug fix comes with a test |
+
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Which runtime does it need?**
+Node 20 or later is enough.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**How do I check a change?**
+Run the test suite; a change needs a passing test.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Small pull requests with a test case are welcome.

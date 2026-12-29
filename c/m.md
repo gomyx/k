@@ -63,28 +63,27 @@ If you keep a hive scale, pass readings to `hive.weighed(kg, date)`. A rise of s
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | What to expect |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Which runtime does it need?**
+Node 20 or later. Nothing else has to be installed.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Issues with a minimal failing example are the most useful kind of report.

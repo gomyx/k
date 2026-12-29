@@ -61,32 +61,3 @@ Wind direction is circular, and averaging 359 with 1 as plain numbers gives 180.
 ## Picking settings
 
 Start with a half-life close to the time over which you expect the real quantity to change. Air temperature drifts slowly, so a few minutes is comfortable, while rainfall intensity needs something much shorter. Then run Ruxbroquei over a week of logs and look at what was rejected. If genuine afternoon warming is being flagged, raise the spike limit before touching anything else.
-
-## Links
-
-- [Releases](https://github.com/gomyx/k/releases)
-- [Wiki](https://github.com/gomyx/k/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--report json` | print findings as one JSON object per line |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
-
-## FAQ
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

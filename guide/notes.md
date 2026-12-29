@@ -88,26 +88,27 @@ MIT
 - [Releases](https://github.com/gomyx/k/releases)
 - [Wiki](https://github.com/gomyx/k/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
-| `--fix` | write a corrected copy next to the input |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How do I check a change?**
+Add a test for the case you care about and run the suite.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Are types included?**
+Yes. Public functions are typed.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Issues with a minimal failing example are the most useful kind of report.
