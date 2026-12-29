@@ -49,39 +49,3 @@ npm run visualize -- order.json
 npm test -- --filter=cases
 ```
 
-## Links
-
-- [Releases](https://github.com/gomyx/k/releases)
-- [Wiki](https://github.com/gomyx/k/wiki)
-
-## Install
-
-```sh
-npm install github:gomyx/k
-```
-
-No runtime dependencies. Tested with Node 20+.
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
-| `--fix` | write a corrected copy next to the input |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

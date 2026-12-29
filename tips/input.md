@@ -60,32 +60,3 @@ Parsing and converting are kept apart on purpose. You can store the parsed objec
 ## Limits
 
 Ranges such as "3 to 4 apples" resolve to the lower bound and set a `approximate` flag, so check it before you print a shopping list. Words like "handful" and "splash" map to rough defaults that you may want to replace with your own. Only English ingredient names are recognised today. Temperatures and oven settings are out of scope, since they follow different rounding habits than weights and volumes do.
-
-## Links
-
-- [Releases](https://github.com/gomyx/k/releases)
-- [Wiki](https://github.com/gomyx/k/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-## Contributing
-
-Issues with a minimal failing input are the most useful kind of report.

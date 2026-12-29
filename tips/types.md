@@ -66,27 +66,26 @@ A team that changes often can keep its list in a file and load it with `huddle.f
 npm install github:gomyx/k
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | What to expect |
 |---|---|
-| `--report json` | print findings as one JSON object per line |
-| `--stdin` | read from standard input instead of a file |
-| `--max N` | stop after N problems |
-| `--strict` | fail on the first problem instead of collecting all of them |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Which runtime does it need?**
+Node 20 or later. Nothing else has to be installed.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
